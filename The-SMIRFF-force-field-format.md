@@ -1,0 +1,3 @@
+## The Smirks Force Field (SMIRFF) format
+
+The SMIRFF format is based on a derivative of the `OpenMM` `ForceField` class and provides an XML format for encoding force fields based on SMIRKS-based chemical perception. While designed for `OpenMM`, parameters encoded in this format can be applied to systems and then these systems converted via `ParmEd` and `InterMol` for simulations in a variety of other simulation packages.
