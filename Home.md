@@ -5,4 +5,4 @@ Most of the material relating to the SMARTY/SMIRKY samplers (for SMARTS- and SMI
 However, more detailed information on some of the material is provided here. 
 
 ###
-* **The SMIRFF forcefield format**: This documents our SMIRFF forcefield format as currently implemented, and notes some plans for the future as well. 
+* **[The SMIRFF force field format](https://github.com/open-forcefield-group/smarty/wiki/The-SMIRFF-force-field-format)**: This documents our SMIRFF forcefield format as currently implemented, and notes some plans for the future as well. 
